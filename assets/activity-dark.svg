@@ -4,17 +4,17 @@
   <clipPath id="bar"><rect x="22" y="56" width="1156" height="12" rx="6"/></clipPath>
   <g clip-path="url(#bar)">
   <rect x="22" y="56" width="1156" height="12" fill="#8B949E"/>
-  <rect x="22" y="56" width="931.318" height="12" fill="#3178c6"/>
-  <rect x="953.318" y="56" width="74.4576" height="12" fill="#00ADD8"/>
-  <rect x="1027.78" y="56" width="67.9582" height="12" fill="#e34c26"/>
-  <rect x="1095.73" y="56" width="23.0036" height="12" fill="#F05138"/>
-  <rect x="1118.74" y="56" width="13.409" height="12" fill="#fcb32c"/>
-  <rect x="1132.15" y="56" width="11.5412" height="12" fill="#f1e05a"/>
+  <rect x="22" y="56" width="924.734" height="12" fill="#3178c6"/>
+  <rect x="946.734" y="56" width="75.6191" height="12" fill="#00ADD8"/>
+  <rect x="1022.35" y="56" width="69.0183" height="12" fill="#e34c26"/>
+  <rect x="1091.37" y="56" width="24.9485" height="12" fill="#F05138"/>
+  <rect x="1116.32" y="56" width="13.6182" height="12" fill="#fcb32c"/>
+  <rect x="1129.94" y="56" width="11.6743" height="12" fill="#f1e05a"/>
   </g>
   <circle cx="28" cy="107" r="6" fill="#3178c6"/>
-  <text x="42" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#F0F6FC">TypeScript 81%</text>
+  <text x="42" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#F0F6FC">TypeScript 80%</text>
   <circle cx="204.88" cy="107" r="6" fill="#00ADD8"/>
-  <text x="218.88" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#F0F6FC">Go 6%</text>
+  <text x="218.88" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#F0F6FC">Go 7%</text>
   <circle cx="301.84000000000003" cy="107" r="6" fill="#e34c26"/>
   <text x="315.84" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#F0F6FC">HTML 6%</text>
   <circle cx="427.6" cy="107" r="6" fill="#F05138"/>
