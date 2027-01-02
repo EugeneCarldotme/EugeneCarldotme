@@ -4,12 +4,12 @@
   <clipPath id="bar"><rect x="22" y="56" width="1156" height="12" rx="6"/></clipPath>
   <g clip-path="url(#bar)">
   <rect x="22" y="56" width="1156" height="12" fill="#8C959F"/>
-  <rect x="22" y="56" width="893.109" height="12" fill="#3178c6"/>
-  <rect x="915.109" y="56" width="80.1845" height="12" fill="#e34c26"/>
-  <rect x="995.293" y="56" width="64.6868" height="12" fill="#00ADD8"/>
-  <rect x="1059.98" y="56" width="27.8833" height="12" fill="#3572A5"/>
-  <rect x="1087.86" y="56" width="21.9823" height="12" fill="#F05138"/>
-  <rect x="1109.85" y="56" width="18.1576" height="12" fill="#f1e05a"/>
+  <rect x="22" y="56" width="894.752" height="12" fill="#3178c6"/>
+  <rect x="916.752" y="56" width="79.6572" height="12" fill="#e34c26"/>
+  <rect x="996.409" y="56" width="64.263" height="12" fill="#00ADD8"/>
+  <rect x="1060.67" y="56" width="27.7006" height="12" fill="#3572A5"/>
+  <rect x="1088.37" y="56" width="21.8391" height="12" fill="#F05138"/>
+  <rect x="1110.21" y="56" width="18.064" height="12" fill="#f1e05a"/>
   </g>
   <circle cx="28" cy="107" r="6" fill="#3178c6"/>
   <text x="42" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#1F2328">TypeScript 77%</text>
